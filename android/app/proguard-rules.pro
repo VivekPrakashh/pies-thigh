@@ -1,0 +1,5 @@
+# Keep Razorpay required classes
+-keep class proguard.annotation.Keep { *; }
+-keep class proguard.annotation.KeepClassMembers { *; }
+-keep class com.razorpay.** { *; }
+-dontwarn com.razorpay.**
